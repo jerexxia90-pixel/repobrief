@@ -1,0 +1,10 @@
+{
+  "name": "repobrief-local",
+  "version": "0.1.0",
+  "description": "A local, metadata-first Git repository briefing for AI-assisted maintenance.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "brief": "node bin/repobrief.mjs" }
+}
